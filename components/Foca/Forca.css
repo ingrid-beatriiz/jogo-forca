@@ -1,0 +1,87 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.forca-svg line,
+.forca-svg circle {
+  stroke: black;
+  stroke-width: 4;
+  fill: none;
+}
+
+.word-display {
+  font-size: 1.5rem;
+  letter-spacing: 10px;
+  margin: 1rem 0;
+  font-family: monospace;
+}
+
+.input-area input {
+  width: 40px;
+  text-align: center;
+  margin-right: 10px;
+  padding: 5px;
+}
+
+.input-area button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.attempts {
+  margin: 1rem 0;
+  font-weight: bold;
+}
+
+.letters span {
+  display: inline-block;
+  margin: 5px;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.correct {
+  background: #86efac;
+}
+
+.wrong {
+  background: #fca5a5;
+}
+
+.win {
+  color: green;
+  font-weight: bold;
+  margin: 1rem;
+}
+
+.lose {
+  color: red;
+  font-weight: bold;
+  margin: 1rem;
+}
+
+.restart {
+  margin-top: 20px;
+  background: #374151;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
